@@ -1,0 +1,362 @@
+[
+    {
+        "id": 1,
+        "niveau": "facile",
+        "enonce": "Combien de joueurs une équipe a-t-elle normalement sur la glace (gardien inclus) ?",
+        "choix": [
+            "4",
+            "5",
+            "6",
+            "7"
+        ],
+        "bonne_reponse": 3
+    },
+    {
+        "id": 2,
+        "niveau": "facile",
+        "enonce": "Comment s'appelle le disque que les joueurs se passent et tirent ?",
+        "choix": [
+            "Une balle",
+            "Un ballon",
+            "Une rondelle",
+            "Un galet"
+        ],
+        "bonne_reponse": 3
+    },
+    {
+        "id": 3,
+        "niveau": "facile",
+        "enonce": "Quelle équipe de la LNH est basée à Montréal ?",
+        "choix": [
+            "Les Maple Leafs",
+            "Les Canadiens",
+            "Les Bruins",
+            "Les Sénateurs"
+        ],
+        "bonne_reponse": 2
+    },
+    {
+        "id": 4,
+        "niveau": "facile",
+        "enonce": "Comment s'appelle le trophée remis à l'équipe championne de la LNH ?",
+        "choix": [
+            "La Coupe Grey",
+            "La Coupe Davis",
+            "La Coupe Memorial",
+            "La Coupe Stanley"
+        ],
+        "bonne_reponse": 4
+    },
+    {
+        "id": 5,
+        "niveau": "facile",
+        "enonce": "Combien de périodes compte un match de hockey ?",
+        "choix": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "bonne_reponse": 2
+    },
+    {
+        "id": 6,
+        "niveau": "facile",
+        "enonce": "Quelle est la durée d'une période en temps réglementaire ?",
+        "choix": [
+            "10 minutes",
+            "15 minutes",
+            "20 minutes",
+            "25 minutes"
+        ],
+        "bonne_reponse": 3
+    },
+    {
+        "id": 7,
+        "niveau": "facile",
+        "enonce": "Quel joueur protège le filet ?",
+        "choix": [
+            "Le défenseur",
+            "L'ailier",
+            "Le centre",
+            "Le gardien de but"
+        ],
+        "bonne_reponse": 4
+    },
+    {
+        "id": 8,
+        "niveau": "facile",
+        "enonce": "Où doit aller un joueur qui reçoit une pénalité ?",
+        "choix": [
+            "Au banc des pénalités",
+            "Aux vestiaires",
+            "Dans les gradins",
+            "À l'infirmerie"
+        ],
+        "bonne_reponse": 1
+    },
+    {
+        "id": 9,
+        "niveau": "facile",
+        "enonce": "Comment appelle-t-on trois buts marqués par un même joueur dans un match ?",
+        "choix": [
+            "Un tour du chapeau",
+            "Un doublé",
+            "Un blanchissage",
+            "Un tir de barrage"
+        ],
+        "bonne_reponse": 1
+    },
+    {
+        "id": 10,
+        "niveau": "facile",
+        "enonce": "Avec quoi les joueurs frappent-ils la rondelle ?",
+        "choix": [
+            "Une raquette",
+            "Un maillet",
+            "Une batte",
+            "Un bâton"
+        ],
+        "bonne_reponse": 4
+    },
+    {
+        "id": 11,
+        "niveau": "moyen",
+        "enonce": "Quel pays a remporté l'or olympique masculin en hockey à Vancouver en 2010 ?",
+        "choix": [
+            "États-Unis",
+            "Suède",
+            "Canada",
+            "Russie"
+        ],
+        "bonne_reponse": 3
+    },
+    {
+        "id": 12,
+        "niveau": "moyen",
+        "enonce": "Quelle est la durée d'une pénalité mineure ?",
+        "choix": [
+            "5 minutes",
+            "2 minutes",
+            "10 minutes",
+            "1 minute"
+        ],
+        "bonne_reponse": 2
+    },
+    {
+        "id": 13,
+        "niveau": "moyen",
+        "enonce": "Que signifie « avoir l'avantage numérique » ?",
+        "choix": [
+            "Avoir plus de joueurs sur la glace à cause d'une pénalité adverse",
+            "Mener par deux buts",
+            "Avoir le dernier changement de joueurs",
+            "Jouer sans gardien de but"
+        ],
+        "bonne_reponse": 1
+    },
+    {
+        "id": 14,
+        "niveau": "moyen",
+        "enonce": "Quel joueur est surnommé « La Merveille » (The Great One) ?",
+        "choix": [
+            "Mario Lemieux",
+            "Wayne Gretzky",
+            "Maurice Richard",
+            "Gordie Howe"
+        ],
+        "bonne_reponse": 2
+    },
+    {
+        "id": 15,
+        "niveau": "moyen",
+        "enonce": "Quel numéro Wayne Gretzky portait-il ?",
+        "choix": [
+            "9",
+            "66",
+            "99",
+            "87"
+        ],
+        "bonne_reponse": 3
+    },
+    {
+        "id": 16,
+        "niveau": "moyen",
+        "enonce": "Quand y a-t-il hors-jeu ?",
+        "choix": [
+            "Quand un attaquant entre dans la zone offensive avant la rondelle",
+            "Quand le gardien quitte son filet",
+            "Quand un joueur touche la rondelle avec la main",
+            "Quand la rondelle sort de la patinoire"
+        ],
+        "bonne_reponse": 1
+    },
+    {
+        "id": 17,
+        "niveau": "moyen",
+        "enonce": "Quel trophée est remis au meilleur gardien de but de la LNH ?",
+        "choix": [
+            "Le trophée Art-Ross",
+            "Le trophée Norris",
+            "Le trophée Hart",
+            "Le trophée Vézina"
+        ],
+        "bonne_reponse": 4
+    },
+    {
+        "id": 18,
+        "niveau": "moyen",
+        "enonce": "Quelle équipe a gagné le plus de Coupes Stanley dans l'histoire de la LNH ?",
+        "choix": [
+            "Les Bruins de Boston",
+            "Les Red Wings de Détroit",
+            "Les Canadiens de Montréal",
+            "Les Maple Leafs de Toronto"
+        ],
+        "bonne_reponse": 3
+    },
+    {
+        "id": 19,
+        "niveau": "moyen",
+        "enonce": "Quel gardien détient le record de victoires en carrière dans la LNH ?",
+        "choix": [
+            "Patrick Roy",
+            "Dominik Hasek",
+            "Carey Price",
+            "Martin Brodeur"
+        ],
+        "bonne_reponse": 4
+    },
+    {
+        "id": 20,
+        "niveau": "moyen",
+        "enonce": "De quelle couleur est la ligne centrale d'une patinoire de la LNH ?",
+        "choix": [
+            "Bleue",
+            "Rouge",
+            "Jaune",
+            "Verte"
+        ],
+        "bonne_reponse": 2
+    },
+    {
+        "id": 21,
+        "niveau": "difficile",
+        "enonce": "Combien de Coupes Stanley Maurice « Rocket » Richard a-t-il gagnées avec les Canadiens ?",
+        "choix": [
+            "5",
+            "6",
+            "8",
+            "11"
+        ],
+        "bonne_reponse": 3
+    },
+    {
+        "id": 22,
+        "niveau": "difficile",
+        "enonce": "Laquelle de ces équipes ne faisait PAS partie des six équipes originales de la LNH ?",
+        "choix": [
+            "Les Penguins de Pittsburgh",
+            "Les Red Wings de Détroit",
+            "Les Rangers de New York",
+            "Les Blackhawks de Chicago"
+        ],
+        "bonne_reponse": 1
+    },
+    {
+        "id": 23,
+        "niveau": "difficile",
+        "enonce": "En quelle année a eu lieu la Série du siècle entre le Canada et l'URSS ?",
+        "choix": [
+            "1968",
+            "1972",
+            "1976",
+            "1980"
+        ],
+        "bonne_reponse": 2
+    },
+    {
+        "id": 24,
+        "niveau": "difficile",
+        "enonce": "Qui a battu en 2025 le record de buts en carrière de Wayne Gretzky dans la LNH ?",
+        "choix": [
+            "Sidney Crosby",
+            "Mario Lemieux",
+            "Jaromir Jagr",
+            "Alexander Ovechkin"
+        ],
+        "bonne_reponse": 4
+    },
+    {
+        "id": 25,
+        "niveau": "difficile",
+        "enonce": "Quel est le nom de la ligue de hockey junior majeur du Québec ?",
+        "choix": [
+            "LHO",
+            "WHL",
+            "LHJMQ",
+            "LNAH"
+        ],
+        "bonne_reponse": 3
+    },
+    {
+        "id": 26,
+        "niveau": "difficile",
+        "enonce": "Quel trophée est remis au meilleur joueur de la saison régulière dans la LNH ?",
+        "choix": [
+            "Le trophée Conn-Smythe",
+            "Le trophée Hart",
+            "Le trophée Calder",
+            "Le trophée Lady Byng"
+        ],
+        "bonne_reponse": 2
+    },
+    {
+        "id": 27,
+        "niveau": "difficile",
+        "enonce": "Combien de joueurs (gardien inclus) reste-t-il à une équipe sur la glace pendant une pénalité mineure, sans autre incident ?",
+        "choix": [
+            "4",
+            "5",
+            "3",
+            "6"
+        ],
+        "bonne_reponse": 2
+    },
+    {
+        "id": 28,
+        "niveau": "difficile",
+        "enonce": "Quelles sont les dimensions officielles d'une rondelle ?",
+        "choix": [
+            "1 pouce d'épaisseur et 3 pouces de diamètre",
+            "2 pouces d'épaisseur et 4 pouces de diamètre",
+            "1 pouce d'épaisseur et 5 pouces de diamètre",
+            "3 pouces d'épaisseur et 1 pouce de diamètre"
+        ],
+        "bonne_reponse": 1
+    },
+    {
+        "id": 29,
+        "niveau": "difficile",
+        "enonce": "En quelle année les Canadiens de Montréal ont-ils remporté leur plus récente Coupe Stanley ?",
+        "choix": [
+            "1986",
+            "2002",
+            "1993",
+            "2021"
+        ],
+        "bonne_reponse": 3
+    },
+    {
+        "id": 30,
+        "niveau": "difficile",
+        "enonce": "Quelle équipe a battu l'URSS lors du « Miracle sur glace » de 1980 ?",
+        "choix": [
+            "Le Canada",
+            "La Suède",
+            "La Finlande",
+            "Les États-Unis"
+        ],
+        "bonne_reponse": 4
+    }
+]
